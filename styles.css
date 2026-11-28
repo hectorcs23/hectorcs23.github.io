@@ -249,8 +249,6 @@ h1, h2, p { margin-top: 0; }
 
 .detail-close:hover { color: var(--accent); }
 
-.detail .tag-list { justify-content: flex-start; margin-bottom: 0.9rem; }
-
 .detail h3 {
   margin: 0 0 0.4rem;
   font-size: clamp(1.4rem, 2.4vw, 1.9rem);
