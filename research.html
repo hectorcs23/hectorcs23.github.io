@@ -63,6 +63,43 @@
             </figure>
           </div>
         </article>
+
+        <article class="research">
+          <div class="project-topline">
+            <span class="project-number">Aug 2025 – Aug 2026</span>
+            <ul class="tag-list" aria-label="Research topics">
+              <li>Quantitative finance</li><li>Backtesting</li><li>Risk management</li>
+            </ul>
+          </div>
+          <h2>Backtesting and position sizing for systematic strategies</h2>
+          <p class="research-meta">Quantitative research assistant, ITESM School of Business. With Dr. Raymundo Díaz, alongside Santiago Mejía Torres.</p>
+
+          <div class="research-body">
+            <p class="project-description">We built a Python backtesting engine end to end, from data loading and signal generation to execution simulation and risk metrics, and used it to screen trend and mean-reversion rules across a universe of large caps. A later phase moved from fixed to dynamic position sizing, comparing equal weight, inverse volatility, a volatility target and a momentum tilt on the same signals, and automated the result as paper trading through Alpaca.</p>
+            <div class="project-bottom">
+              <p class="project-result"><span>Honest limitation</span> The portfolio legs were picked because they already worked over the test window, so that comparison is in sample. Selecting on an earlier period and evaluating out of sample is the test that counts.</p>
+            </div>
+          </div>
+
+          <div class="research-gallery">
+            <figure>
+              <img src="assets/research/quant-sharpe-heatmap.png" alt="Heatmap of Sharpe ratios for ten tickers under buy and hold, SMA crossover, RSI mean reversion and MACD crossover" loading="lazy" decoding="async" />
+              <figcaption>Sharpe ratio of each rule against buy and hold, ticker by ticker.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/research/quant-portfolio-equity.png" alt="Equity curves of an eight-leg portfolio under four position-sizing methods" loading="lazy" decoding="async" />
+              <figcaption>The same signals under four position-sizing methods.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/research/quant-drawdown.png" alt="Drawdown curves of the eight-leg portfolio under the four position-sizing methods" loading="lazy" decoding="async" />
+              <figcaption>What each method costs in drawdown.</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-bottom">
+            <a class="project-link" href="https://github.com/hectorcs23/cross-asset-stat-arb" rel="noreferrer">Cross-asset strategy from this work <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </main>
 

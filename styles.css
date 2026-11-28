@@ -469,6 +469,8 @@ footer p { margin: 0; }
   background: var(--white);
 }
 
+.research-gallery + .project-bottom { margin-top: 1.75rem; }
+
 .research-gallery figcaption {
   margin-top: 0.55rem;
   color: var(--muted);
