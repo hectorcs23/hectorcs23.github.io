@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#f8f8f5" />
     <title>Projects | Héctor Campbell Salas</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=3" />
+    <link rel="stylesheet" href="styles.css?v=4" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -52,12 +52,12 @@
           <h2>RiskGate</h2>
           <p class="project-lede">A rules-first checkpoint for deciding whether an options trade deserves capital.</p>
           <div class="project-text">
-          <p class="project-description">The engine scores market regime, technical setup, option quality and trade-plan discipline on one scale. Hard stops reject trades that break a non-negotiable constraint; the rest go on to Monte Carlo probability of profit and Kelly-capped sizing.</p>
-          <p class="project-description">A separate study asked whether a forecast should drive the <em>exit</em>: ten large caps, trained through 2021, out of sample from 2024, 5 bps of costs, testing an EWMA filter, a GJR-GARCH(1,1)-t filter and a DeepAR-style LSTM against buy and hold.</p>
+          <p class="project-description">One score from market regime, technical setup, option quality and trade-plan discipline. Hard stops reject a trade outright; the rest get Monte Carlo probability of profit and Kelly-capped sizing.</p>
+          <p class="project-description">A separate study tested whether a forecast should drive the <em>exit</em>: ten large caps, out of sample from 2024, 5 bps of costs.</p>
           </div>
           <div class="project-bottom">
             <p class="project-result"><span>Key output</span> Approve, reject or resize before the order is placed.</p>
-            <p class="project-result"><span>What the validation decided</span> The GARCH advantage did not hold up, so none of these exit rules was added to the live score. The engine is explainable, not proven profitable.</p>
+            <p class="project-result"><span>What the validation decided</span> The GARCH edge did not survive a stricter rerun, so no exit rule went into the live score.</p>
             <a class="project-link" href="https://github.com/hectorcs23/riskgate-options-risk-engine" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
           </div>
         </article>
@@ -75,7 +75,7 @@
           </figure>
           <h2>Bell-furnace annealing</h2>
           <p class="project-lede">A thermal digital twin and coil-load optimizer for industrial bell annealing.</p>
-          <p class="project-description">Anisotropic heat transfer through wound steel coils, tracking the cold spot that decides when the cycle can end. A recrystallization layer links temperature history to material properties, and a simulated-annealing optimizer searches load configurations under production constraints.</p>
+          <p class="project-description">Anisotropic heat transfer through wound coils, tracking the cold spot that decides when the cycle can end, with a simulated-annealing optimizer for the load.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Validated result</span> 12.6 °C cold-spot RMSE; production trials shortened cycles by 8%.</p>
             <a class="project-link" href="https://github.com/hectorcs23/bell-annealing-optimization" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -95,7 +95,7 @@
           </figure>
           <h2>FSAE EV drivetrain and cooling</h2>
           <p class="project-lede">Powertrain and cooling design for an electric Formula SAE car.</p>
-          <p class="project-description">Sizing an EMRAX 228 chain drivetrain and a dual-radiator liquid-cooling loop against packaging, performance and competition constraints, then rebuilding the calculations to check the assumptions and find a legal operating point.</p>
+          <p class="project-description">Sizing an EMRAX 228 chain drivetrain and a dual-radiator liquid-cooling loop against packaging, performance and competition limits.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Design point</span> 48.2 °C predicted motor-inlet temperature.</p>
             <a class="project-link" href="https://github.com/hectorcs23/fsae-ev-drivetrain-cooling" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -115,7 +115,7 @@
           </figure>
           <h2>Fringe-projection 3D scanner</h2>
           <p class="project-lede">A camera and mini projector turned into a structured-light 3D scanner.</p>
-          <p class="project-description">Phase-shifted fringe patterns give the wrapped phase, and several frequencies remove the ambiguity. Calibration and triangulation turn the measurements into a surface that exports as a printable STL.</p>
+          <p class="project-description">Phase-shifted fringes give the wrapped phase and several frequencies remove the ambiguity. Calibration and triangulation produce a printable STL.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Complete pipeline</span> Projected fringes to a printable three-dimensional mesh.</p>
             <a class="project-link" href="https://github.com/hectorcs23/fringe-projection-3d-reconstruction" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -135,7 +135,7 @@
           </figure>
           <h2>Cross-asset statistical arbitrage</h2>
           <p class="project-lede">A market-neutral strategy built from common structure across 32 exchange-traded funds.</p>
-          <p class="project-description">PCA and factor regressions isolate residual price moves, modeled as Ornstein–Uhlenbeck processes and turned into entry and exit signals. Transaction costs, walk-forward checks and paper trading come before any claim.</p>
+          <p class="project-description">PCA and factor regressions isolate residual price moves, modeled as Ornstein–Uhlenbeck processes and turned into signals, with costs and walk-forward checks.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Evaluation</span> 0.87 out-of-sample Sharpe ratio.</p>
             <a class="project-link" href="https://github.com/hectorcs23/cross-asset-stat-arb" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -155,7 +155,7 @@
           </figure>
           <h2>Wave packet at a potential barrier</h2>
           <p class="project-lede">An analytic and numerical study of quantum tunneling in the time domain.</p>
-          <p class="project-description">Scattering eigenstates are combined into a Gaussian wave packet and propagated against a rectangular barrier. Animations show reflection, transmission and the Hartman effect, checked independently against the spectral prediction.</p>
+          <p class="project-description">Scattering eigenstates build a Gaussian packet propagated against a rectangular barrier, with animations of reflection, transmission and the Hartman effect.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Verification</span> Transmission agrees with theory to roughly one part in 10⁴.</p>
             <a class="project-link" href="https://github.com/hectorcs23/wave-packet-potential-barrier" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -175,7 +175,7 @@
           </figure>
           <h2>Screen-luminance robot arm</h2>
           <p class="project-lede">A two-axis instrument that maps brightness across a display automatically.</p>
-          <p class="project-description">A 3D-printed arm positions a VEML7700 light sensor with inverse kinematics, custom electronics and a Python control application. The sensor is characterized rather than trusted, which turns the prototype into a measurement tool.</p>
+          <p class="project-description">A 3D-printed arm positions a VEML7700 light sensor with inverse kinematics, custom electronics and a Python control application. The sensor is characterized, not trusted.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Calibration</span> 2.3% measurement error after a one-point correction.</p>
             <a class="project-link" href="https://github.com/hectorcs23/screen-luminance-robot-arm" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -195,7 +195,7 @@
           </figure>
           <h2>Rotary-cutter dynamics</h2>
           <p class="project-lede">A first-principles model of an agricultural cutter and the redesign it motivated.</p>
-          <p class="project-description">A Lagrangian model of the rotor, the free-swinging blades and a real engine torque curve predicts spin-up and steady operation. With the energy demand understood, the disc geometry was redesigned and checked structurally.</p>
+          <p class="project-description">A Lagrangian model of the rotor, the free-swinging blades and a real engine torque curve, used to redesign the disc.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Design improvement</span> 23% less spin-up energy.</p>
             <a class="project-link" href="https://github.com/hectorcs23/rotary-cutter-dynamics" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -215,7 +215,7 @@
           </figure>
           <h2>Fuel demand and price forecasting</h2>
           <p class="project-lede">Station-level forecasts designed for inventory decisions, not just model fit.</p>
-          <p class="project-description">SARIMA models for gasoline demand and fuel prices at five stations, with AIC order search, residual diagnostics and 95% prediction intervals. Out-of-sample tests separate the forecastable series from those that behave like random walks.</p>
+          <p class="project-description">SARIMA models for gasoline demand and prices at five stations, with order search, residual diagnostics and 95% prediction intervals.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Out-of-sample result</span> Gasoline-demand error improved by 17–21% over the naive forecast.</p>
             <a class="project-link" href="https://github.com/hectorcs23/sarima-fuel-demand" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -235,9 +235,9 @@
           </figure>
           <h2>QuantileFlow</h2>
           <p class="project-lede">What a small budget can actually buy in options, and what the implied distribution says about it.</p>
-          <p class="project-description">The comparator asks how many whole contracts of one series a budget buys once both commissions are reserved, what the position is worth after repricing under each scenario, and whether anything beats holding cash. Underneath, a PDE solver recovers the risk-neutral distribution and its sensitivities from the chain, checked against closed-form Black–Scholes and put-call parity. Scenarios carry no probabilities, so the worst case of a list is never dressed up as a maximum loss.</p>
+          <p class="project-description">How many whole contracts a budget buys once commissions are reserved, and whether any beats cash. Underneath, a PDE solver recovers the risk-neutral distribution from the chain, checked against Black–Scholes and put-call parity.</p>
           <div class="project-bottom">
-            <p class="project-result"><span>On a real capture</span> Of 1,889 observed calls, 57 were computable with US$300 and seven days — and 0 passed the quality gates as enabled purchases. The indicative feed and the parity-implied index reference are why.</p>
+            <p class="project-result"><span>On a real capture</span> Of 1,889 observed calls, 57 were computable with US$300 and seven days, and none passed the quality gates.</p>
             <div class="project-links">
               <a class="project-link" href="demo/quantileflow/">Interactive demo <span aria-hidden="true">→</span></a>
               <a class="project-link" href="https://github.com/hectorcs23/QuantileFlow/blob/main/docs/CONTRATOS_OBSERVADOS_2026-11-06.md" rel="noreferrer">Observed-contracts study <span class="idioma">(in Spanish)</span> <span aria-hidden="true">↗</span></a>
@@ -258,7 +258,7 @@
           </figure>
           <h2>Blackjack Risk Lab</h2>
           <p class="project-lede">A solvable game used to test how uncertainty changes a decision.</p>
-          <p class="project-description">An exact combinatorial evaluator and a finite-shoe simulator check estimated decisions against a specified model. The study compares nominal Kelly sizing with Wasserstein and chi-squared robust optimization, then challenges itself with independent problems and deliberate data mutations. It reports model behavior, not casino performance.</p>
+          <p class="project-description">An exact combinatorial evaluator and a finite-shoe simulator compare nominal Kelly sizing with Wasserstein and chi-squared robust optimization. It reports model behavior, not casino performance.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Exact rule check</span> Changing only blackjack payout from 3:2 to 6:5 lowers player expected value by 1.352894 percentage points in the infinite-deck model without late surrender.</p>
             <a class="project-link" href="https://github.com/hectorcs23/blackjack-risk-lab" rel="noreferrer">View research and results <span aria-hidden="true">↗</span></a>
