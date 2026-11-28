@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Research by Héctor Campbell Salas: sensitivity analysis of chaotic systems at McGill University." />
+    <meta name="theme-color" content="#f8f8f5" />
+    <title>Research | Héctor Campbell Salas</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#research">Skip to research</a>
+
+    <header class="site-header">
+      <a class="name" href="index.html">Héctor Campbell Salas</a>
+      <nav class="tab-nav" aria-label="Portfolio section">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </header>
+
+    <main id="research" class="page-shell">
+      <header class="view-heading">
+        <h1>Research</h1>
+        <div class="heading-copy">
+          <p>Numerical methods for sensitivity analysis and optimization.</p>
+        </div>
+      </header>
+
+      <div class="research-list">
+        <article class="research">
+          <div class="project-topline">
+            <span class="project-number">Sep – Dec 2026</span>
+            <ul class="tag-list" aria-label="Research topics">
+              <li>Chaotic dynamics</li><li>Sensitivity analysis</li><li>Newton methods</li>
+            </ul>
+          </div>
+          <h2>Sensitivity analysis of the Lorenz attractor</h2>
+          <p class="research-meta">Visiting research student, Computational Aerodynamics Group, McGill University. With Prof. Siva Nadarajah.</p>
+
+          <div class="research-body">
+            <p class="project-description">Optimizing turbulent flows needs the gradient of a long-time average, but in a chaotic system the tangent solution grows exponentially and the usual gradient blows up. On a Lorenz benchmark with a known exact answer, I compared a Monte Carlo ensemble against two orbit-based methods: unstable periodic orbits, found with a variational Newton solver written from scratch, and discontinuous periodic orbits followed by continuation.</p>
+            <div class="project-bottom">
+              <p class="project-result"><span>Result</span> The periodic orbits recover the exact sensitivity to 10<sup>−14</sup> and match the published values of Lasagna (2018) to 7 decimals; Monte Carlo with 1,000 trajectories keeps a statistical error of about 0.006.</p>
+            </div>
+          </div>
+
+          <div class="research-gallery">
+            <figure>
+              <img src="assets/research/lorenz-attractor.png" alt="One trajectory of the Lorenz attractor in three dimensions" loading="lazy" decoding="async" />
+              <figcaption>The Lorenz attractor (σ = 10, β = 8/3, ρ = 28).</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/research/upo-set.png" alt="203 distinct unstable periodic orbits of the Lorenz attractor, plotted together" loading="lazy" decoding="async" />
+              <figcaption>203 distinct unstable periodic orbits found from near recurrences.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/research/dpo-continuation.png" alt="The same discontinuous periodic orbit at rho equal to 28 and rho equal to 36, with its fixed gap" loading="lazy" decoding="async" />
+              <figcaption>One discontinuous periodic orbit followed from ρ = 28 to ρ = 36.</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Héctor Campbell Salas <span aria-hidden="true">/</span> 2026</p>
+      <a href="https://github.com/hectorcs23" rel="noreferrer">GitHub</a>
+    </footer>
+  </body>
+</html>
