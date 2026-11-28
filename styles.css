@@ -218,6 +218,8 @@ h1, h2, p { margin-top: 0; }
 
 .project-visual--compact { max-width: none; }
 
+.project-visual--wide { width: clamp(20rem, 44%, 30rem); }
+
 .project-visual img {
   display: block;
   width: 100%;
