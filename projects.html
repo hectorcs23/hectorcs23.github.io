@@ -45,15 +45,15 @@
               <li>Options risk</li><li>Monte Carlo</li><li>TypeScript</li>
             </ul>
           </div>
-          <h2>RiskGate</h2>
-          <p class="project-lede">A rules-first checkpoint for deciding whether an options trade deserves capital.</p>
           <figure class="project-visual">
             <img src="assets/projects/riskgate-exit-forecasting.png" alt="Cumulative wealth comparison between buy and hold and EWMA, GJR-GARCH-t and DeepAR-style exit forecasts" loading="lazy" decoding="async" />
             <figcaption>Out-of-sample cumulative wealth compares the exit-forecasting approaches with a buy-and-hold benchmark.</figcaption>
           </figure>
+          <h2>RiskGate</h2>
+          <p class="project-lede">A rules-first checkpoint for deciding whether an options trade deserves capital.</p>
           <div class="project-text">
-          <p class="project-description">The engine combines market regime, technical setup, option quality and trade-plan discipline into a continuous score. Hard stops reject trades that violate non-negotiable constraints; accepted trades continue to Monte Carlo probability-of-profit analysis and Kelly-capped position sizing. The decision path stays explicit and auditable instead of hiding behind a black-box model.</p>
-          <p class="project-description">A separate study asked whether a forecast should drive the <em>exit</em>: ten large-cap tickers, training through 2021, out-of-sample from 2024, 5 bps of costs. A GJR-GARCH(1,1)-t volatility filter looked best on risk-adjusted terms — Sharpe 1.31 against 1.16 for buy and hold, with the drawdown cut from −27.5% to −18.5% — while an EWMA filter and a DeepAR-style LSTM did not. A second, stricter run settled it: with per-asset normalization, gradual exits and a quantile LightGBM benchmark, the bootstrap 90% interval for the Sharpe difference against buy and hold straddles zero.</p>
+          <p class="project-description">The engine scores market regime, technical setup, option quality and trade-plan discipline on one scale. Hard stops reject trades that break a non-negotiable constraint; the rest go on to Monte Carlo probability of profit and Kelly-capped sizing.</p>
+          <p class="project-description">A separate study asked whether a forecast should drive the <em>exit</em>: ten large caps, trained through 2021, out of sample from 2024, 5 bps of costs, testing an EWMA filter, a GJR-GARCH(1,1)-t filter and a DeepAR-style LSTM against buy and hold.</p>
           </div>
           <div class="project-bottom">
             <p class="project-result"><span>Key output</span> Approve, reject or resize before the order is placed.</p>
@@ -69,13 +69,13 @@
               <li>Heat transfer</li><li>Optimization</li><li>Ternium</li>
             </ul>
           </div>
-          <h2>Bell-furnace annealing</h2>
-          <p class="project-lede">A thermal digital twin and coil-load optimizer for industrial bell annealing.</p>
           <figure class="project-visual">
             <img src="assets/projects/bell-coil-field.png" alt="Simulated temperature field in a steel coil and the cold-spot heating curve during annealing" loading="lazy" decoding="async" />
             <figcaption>The cold spot heats several hours behind the furnace atmosphere and determines when the cycle can safely end.</figcaption>
           </figure>
-          <p class="project-description">The model solves anisotropic heat transfer through wound steel coils and follows the cold spot that governs the cycle. A recrystallization layer connects temperature history to material properties, while a simulated-annealing optimizer searches for stronger load configurations under real production constraints.</p>
+          <h2>Bell-furnace annealing</h2>
+          <p class="project-lede">A thermal digital twin and coil-load optimizer for industrial bell annealing.</p>
+          <p class="project-description">Anisotropic heat transfer through wound steel coils, tracking the cold spot that decides when the cycle can end. A recrystallization layer links temperature history to material properties, and a simulated-annealing optimizer searches load configurations under production constraints.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Validated result</span> 12.6 °C cold-spot RMSE; production trials shortened cycles by 8%.</p>
             <a class="project-link" href="https://github.com/hectorcs23/bell-annealing-optimization" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -89,13 +89,13 @@
               <li>Vehicle engineering</li><li>Thermal design</li><li>Python</li>
             </ul>
           </div>
-          <h2>FSAE EV drivetrain and cooling</h2>
-          <p class="project-lede">Powertrain and cooling design for an electric Formula SAE car.</p>
           <figure class="project-visual project-visual--compact">
             <img src="assets/projects/fsae-car.jpg" alt="Complete carbon-fiber Formula SAE electric race car render" loading="lazy" decoding="async" />
             <figcaption>The complete Tec Racing FSAE EV, integrating the drivetrain and cooling design into the finished vehicle.</figcaption>
           </figure>
-          <p class="project-description">The project sizes an EMRAX 228 chain drivetrain and a dual-radiator liquid-cooling loop around packaging, performance and competition constraints. A second analysis rebuilds the original calculations, checks the assumptions and identifies a legal operating point instead of treating the first design as final.</p>
+          <h2>FSAE EV drivetrain and cooling</h2>
+          <p class="project-lede">Powertrain and cooling design for an electric Formula SAE car.</p>
+          <p class="project-description">Sizing an EMRAX 228 chain drivetrain and a dual-radiator liquid-cooling loop against packaging, performance and competition constraints, then rebuilding the calculations to check the assumptions and find a legal operating point.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Design point</span> 48.2 °C predicted motor-inlet temperature.</p>
             <a class="project-link" href="https://github.com/hectorcs23/fsae-ev-drivetrain-cooling" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -109,13 +109,13 @@
               <li>Optics</li><li>3D reconstruction</li><li>Python</li>
             </ul>
           </div>
-          <h2>Fringe-projection 3D scanner</h2>
-          <p class="project-lede">A camera and mini projector turned into a structured-light 3D scanner.</p>
           <figure class="project-visual">
             <img src="assets/projects/fringe-scanner.png" alt="Four stages of the scanner pipeline: projected fringes, height map, STL mesh and 3D print" loading="lazy" decoding="async" />
             <figcaption>The complete reconstruction path, from light projected onto the object to a physical printed copy.</figcaption>
           </figure>
-          <p class="project-description">The system projects phase-shifted fringe patterns, recovers wrapped phase and combines multiple frequencies to remove ambiguity. After calibration, triangulation converts the optical measurements into a surface that can be cleaned and exported as a 3D-printable STL.</p>
+          <h2>Fringe-projection 3D scanner</h2>
+          <p class="project-lede">A camera and mini projector turned into a structured-light 3D scanner.</p>
+          <p class="project-description">Phase-shifted fringe patterns give the wrapped phase, and several frequencies remove the ambiguity. Calibration and triangulation turn the measurements into a surface that exports as a printable STL.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Complete pipeline</span> Projected fringes to a printable three-dimensional mesh.</p>
             <a class="project-link" href="https://github.com/hectorcs23/fringe-projection-3d-reconstruction" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -129,13 +129,13 @@
               <li>Quant finance</li><li>Stochastic processes</li><li>Python</li>
             </ul>
           </div>
-          <h2>Cross-asset statistical arbitrage</h2>
-          <p class="project-lede">A market-neutral strategy built from common structure across 32 exchange-traded funds.</p>
           <figure class="project-visual">
             <img src="assets/projects/stat-arb-equity.png" alt="Out-of-sample equity and drawdown curves for three cross-asset statistical arbitrage strategies" loading="lazy" decoding="async" />
             <figcaption>Out-of-sample equity and drawdown paths for PCA, factor-residual and ensemble implementations.</figcaption>
           </figure>
-          <p class="project-description">PCA and factor regressions isolate residual price movements, which are modeled as Ornstein–Uhlenbeck processes and converted into entry and exit signals. The research includes transaction costs, walk-forward checks, sensitivity tests and a paper-trading implementation rather than stopping at an in-sample backtest.</p>
+          <h2>Cross-asset statistical arbitrage</h2>
+          <p class="project-lede">A market-neutral strategy built from common structure across 32 exchange-traded funds.</p>
+          <p class="project-description">PCA and factor regressions isolate residual price moves, modeled as Ornstein–Uhlenbeck processes and turned into entry and exit signals. Transaction costs, walk-forward checks and paper trading come before any claim.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Evaluation</span> 0.87 out-of-sample Sharpe ratio.</p>
             <a class="project-link" href="https://github.com/hectorcs23/cross-asset-stat-arb" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -149,13 +149,13 @@
               <li>Quantum mechanics</li><li>Numerical methods</li><li>Manim</li>
             </ul>
           </div>
-          <h2>Wave packet at a potential barrier</h2>
-          <p class="project-lede">An analytic and numerical study of quantum tunneling in the time domain.</p>
           <figure class="project-visual">
             <img src="assets/projects/wave-packet.gif" alt="Animated quantum wave packet splitting at a potential barrier into reflected and transmitted components" loading="lazy" decoding="async" />
             <figcaption>The propagated packet splits at the barrier; its final probabilities are checked against the spectral prediction.</figcaption>
           </figure>
-          <p class="project-description">Scattering eigenstates are combined into a Gaussian wave packet and propagated against a rectangular barrier. Numerical integration and animations make reflection, transmission and the Hartman effect visible, while independent checks ensure that the time-domain behavior agrees with the spectral prediction.</p>
+          <h2>Wave packet at a potential barrier</h2>
+          <p class="project-lede">An analytic and numerical study of quantum tunneling in the time domain.</p>
+          <p class="project-description">Scattering eigenstates are combined into a Gaussian wave packet and propagated against a rectangular barrier. Animations show reflection, transmission and the Hartman effect, checked independently against the spectral prediction.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Verification</span> Transmission agrees with theory to roughly one part in 10⁴.</p>
             <a class="project-link" href="https://github.com/hectorcs23/wave-packet-potential-barrier" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -169,13 +169,13 @@
               <li>Robotics</li><li>Metrology</li><li>PCB</li>
             </ul>
           </div>
-          <h2>Screen-luminance robot arm</h2>
-          <p class="project-lede">A two-axis instrument that maps brightness across a display automatically.</p>
           <figure class="project-visual">
             <img src="assets/projects/luminance-arm.png" alt="The physical two-axis luminance robot beside its Python control and inverse-kinematics interface" loading="lazy" decoding="async" />
             <figcaption>The finished instrument and the control application used to position it over a display.</figcaption>
           </figure>
-          <p class="project-description">A 3D-printed arm positions a VEML7700 light sensor using inverse kinematics, custom electronics and a Python control application. The project also characterizes the sensor rather than assuming its readings are correct, turning a robotics prototype into a repeatable measurement tool.</p>
+          <h2>Screen-luminance robot arm</h2>
+          <p class="project-lede">A two-axis instrument that maps brightness across a display automatically.</p>
+          <p class="project-description">A 3D-printed arm positions a VEML7700 light sensor with inverse kinematics, custom electronics and a Python control application. The sensor is characterized rather than trusted, which turns the prototype into a measurement tool.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Calibration</span> 2.3% measurement error after a one-point correction.</p>
             <a class="project-link" href="https://github.com/hectorcs23/screen-luminance-robot-arm" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -189,13 +189,13 @@
               <li>Dynamics</li><li>ODEs</li><li>Optimization</li>
             </ul>
           </div>
-          <h2>Rotary-cutter dynamics</h2>
-          <p class="project-lede">A first-principles model of an agricultural cutter and the redesign it motivated.</p>
           <figure class="project-visual">
             <img src="assets/projects/rotary-cutter.png" alt="Rotary-cutter simulator showing blade angular speed, engine power and field coverage" loading="lazy" decoding="async" />
             <figcaption>The simulator connects transient blade motion and engine power with the cutter's field operation.</figcaption>
           </figure>
-          <p class="project-description">A Lagrangian model captures the rotor, free-swinging blades and a real engine torque curve to predict spin-up and steady operation. Once the energy demand was understood, the disc geometry was redesigned and checked structurally instead of optimizing mass in isolation.</p>
+          <h2>Rotary-cutter dynamics</h2>
+          <p class="project-lede">A first-principles model of an agricultural cutter and the redesign it motivated.</p>
+          <p class="project-description">A Lagrangian model of the rotor, the free-swinging blades and a real engine torque curve predicts spin-up and steady operation. With the energy demand understood, the disc geometry was redesigned and checked structurally.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Design improvement</span> 23% less spin-up energy.</p>
             <a class="project-link" href="https://github.com/hectorcs23/rotary-cutter-dynamics" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -209,13 +209,13 @@
               <li>Forecasting</li><li>Time series</li><li>statsmodels</li>
             </ul>
           </div>
-          <h2>Fuel demand and price forecasting</h2>
-          <p class="project-lede">Station-level forecasts designed for inventory decisions, not just model fit.</p>
           <figure class="project-visual">
             <img src="assets/projects/sarima-forecast.png" alt="SARIMA price and demand forecasts with prediction intervals and residual diagnostics" loading="lazy" decoding="async" />
             <figcaption>Forecasts are shown with uncertainty bands and residual checks, not as unsupported point estimates.</figcaption>
           </figure>
-          <p class="project-description">SARIMA models estimate gasoline demand and fuel prices across five stations, with AIC order search, residual diagnostics and 95% prediction intervals. Out-of-sample tests compare the models with a naive baseline and separate the series that are genuinely forecastable from those that behave like random walks.</p>
+          <h2>Fuel demand and price forecasting</h2>
+          <p class="project-lede">Station-level forecasts designed for inventory decisions, not just model fit.</p>
+          <p class="project-description">SARIMA models for gasoline demand and fuel prices at five stations, with AIC order search, residual diagnostics and 95% prediction intervals. Out-of-sample tests separate the forecastable series from those that behave like random walks.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Out-of-sample result</span> Gasoline-demand error improved by 17–21% over the naive forecast.</p>
             <a class="project-link" href="https://github.com/hectorcs23/sarima-fuel-demand" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
@@ -229,13 +229,13 @@
               <li>Options</li><li>PDE &amp; numerical methods</li><li>Python</li>
             </ul>
           </div>
-          <h2>QuantileFlow</h2>
-          <p class="project-lede">What a small budget can actually buy in options, and what the implied distribution says about it.</p>
           <figure class="project-visual">
             <img src="assets/projects/quantileflow-budget.png" alt="Net profit and loss against the move in the underlying for four whole-contract option positions bought with the same US$300 budget, plus a flat line for staying in cash" loading="lazy" decoding="async" />
             <figcaption>The same budget buys very different payoff shapes. Near zero move every position loses; staying in cash is the flat line the others have to beat.</figcaption>
           </figure>
-          <p class="project-description">Two halves. The comparator asks a budget question honestly: how many whole contracts of one series fit once both commissions are reserved, what the position is worth after repricing it under each scenario, and whether any candidate beats simply holding cash. The numerical core underneath recovers the risk-neutral distribution from the option chain and its sensitivities with a PDE solver, checked against closed-form Black–Scholes and put-call parity rather than trusted on faith. Scenarios carry no estimated probabilities, so the worst case of a list is never dressed up as a maximum loss.</p>
+          <h2>QuantileFlow</h2>
+          <p class="project-lede">What a small budget can actually buy in options, and what the implied distribution says about it.</p>
+          <p class="project-description">The comparator asks how many whole contracts of one series a budget buys once both commissions are reserved, what the position is worth after repricing under each scenario, and whether anything beats holding cash. Underneath, a PDE solver recovers the risk-neutral distribution and its sensitivities from the chain, checked against closed-form Black–Scholes and put-call parity. Scenarios carry no probabilities, so the worst case of a list is never dressed up as a maximum loss.</p>
           <div class="project-bottom">
             <p class="project-result"><span>On a real capture</span> Of 1,889 observed calls, 57 were computable with US$300 and seven days — and 0 passed the quality gates as enabled purchases. The indicative feed and the parity-implied index reference are why.</p>
             <div class="project-links">
@@ -252,13 +252,13 @@
               <li>Decision science</li><li>Robust optimization</li><li>Python</li>
             </ul>
           </div>
-          <h2>Blackjack Risk Lab</h2>
-          <p class="project-lede">A solvable game used to test how uncertainty changes a decision.</p>
           <figure class="project-visual">
             <img src="assets/projects/blackjack-kelly.png" alt="Robust and parametric Kelly multipliers against simulated rounds on a logarithmic scale" loading="lazy" decoding="async" />
             <figcaption>At the tested 64,000 rounds, the robust model selects zero while a parametric estimate still uses 56% of nominal Kelly.</figcaption>
           </figure>
-          <p class="project-description">An exact combinatorial evaluator and a finite-shoe simulator make it possible to check estimated decisions against a specified model. The study compares nominal Kelly sizing with Wasserstein and chi-squared robust optimization, then challenges its own results with independent numerical problems and deliberate data mutations. It reports model behavior, not casino performance.</p>
+          <h2>Blackjack Risk Lab</h2>
+          <p class="project-lede">A solvable game used to test how uncertainty changes a decision.</p>
+          <p class="project-description">An exact combinatorial evaluator and a finite-shoe simulator check estimated decisions against a specified model. The study compares nominal Kelly sizing with Wasserstein and chi-squared robust optimization, then challenges itself with independent problems and deliberate data mutations. It reports model behavior, not casino performance.</p>
           <div class="project-bottom">
             <p class="project-result"><span>Exact rule check</span> Changing only blackjack payout from 3:2 to 6:5 lowers player expected value by 1.352894 percentage points in the infinite-deck model without late surrender.</p>
             <a class="project-link" href="https://github.com/hectorcs23/blackjack-risk-lab" rel="noreferrer">View research and results <span aria-hidden="true">↗</span></a>
