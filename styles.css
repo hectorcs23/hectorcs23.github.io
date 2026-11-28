@@ -294,19 +294,7 @@ footer {
 footer p { margin: 0; }
 
 @media (max-width: 860px) {
-  .project {
-    display: flex;
-    flex-direction: column;
-    max-width: 44rem;
-  }
-
-  .project-topline { order: 1; }
-  .project h2 { order: 2; }
-  .project-lede { order: 3; }
-  .project-visual { order: 4; }
-  .project-description,
-  .project-text { order: 5; }
-  .project-bottom { order: 6; }
+  .project { max-width: 44rem; }
 
   .project-visual {
     float: none;
