@@ -82,6 +82,7 @@
             </figure>
             <p class="project-description">Anisotropic heat transfer through wound coils, tracking the cold spot that decides when the cycle can end, with a simulated-annealing optimizer for the load.</p>
             <p class="project-description">The version handed over to the plant adds a JMAK recrystallization layer on top of the thermal field, with mechanical properties predicted from a correlation study on plant data. Predicted properties came within 10% of the measured values.</p>
+            <p class="project-description">Additionally, an algorithm for building the loads was developed under the same simulated-annealing scheme. Coils are swapped between charges and every candidate arrangement is scored by an objective function that weighs total charge mass against stack height, the two quantities that decide how much steel fits under one bell and how far the heat has to travel to reach the cold spot. Swaps that worsen the score are still accepted with a probability that falls as the temperature drops, so the search roams over very different charge layouts early on and settles into refinement late.</p>
             <p class="project-result"><span>Validated result</span> 12.6 °C cold-spot RMSE; production trials shortened cycles by 8%.</p>
             <div class="project-links"><a class="project-link" href="https://github.com/hectorcs23/bell-annealing-optimization" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
           </dialog>
@@ -155,8 +156,8 @@
               <img class="detail-img" src="assets/projects/stat-arb-equity.png" alt="Out-of-sample equity and drawdown curves for three cross-asset statistical arbitrage strategies" loading="lazy" decoding="async"/>
               <figcaption></figcaption>
             </figure>
-            <p class="project-description">PCA and factor regressions isolate residual price moves, modeled as Ornstein–Uhlenbeck processes and turned into signals, with costs and walk-forward checks.</p>
-            <p class="project-result"><span>Evaluation</span> 0.87 out-of-sample Sharpe ratio.</p>
+            <p class="project-description">Each of the 32 funds is regressed on its principal components and, separately, on a set of macro proxies: market (SPY), dollar (UUP), rates (TLT), credit (HYG), inflation (TIP), oil (USO) and gold (GLD). What neither model explains is the residual, modeled as an Ornstein–Uhlenbeck process, and a trade is only taken when both models agree on the direction of the deviation.</p>
+            <p class="project-description">Trading the residual on its own, with the market leg hedged out by buying or selling the index, lowered the Sharpe ratio rather than cleaning the signal up. Much of the edge the strategy reports is market movement, not mean reversion :(</p>
           </dialog>
         </article>
 
@@ -205,6 +206,7 @@
               <figcaption></figcaption>
             </figure>
             <p class="project-description">A 3D-printed arm positions a VEML7700 light sensor with inverse kinematics, custom electronics and a Python control application. The sensor is characterized, not trusted.</p>
+            <p class="project-description">The application talks to the Arduino over WiFi, so the arm is driven wirelessly from the app with no tether to the host machine.</p>
             <p class="project-result"><span>Calibration</span> 2.3% measurement error after a one-point correction.</p>
             <div class="project-links"><a class="project-link" href="https://github.com/hectorcs23/screen-luminance-robot-arm" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
           </dialog>
@@ -255,6 +257,7 @@
               <figcaption></figcaption>
             </figure>
             <p class="project-description">SARIMA models for gasoline demand and prices at five stations, with order search, residual diagnostics and 95% prediction intervals.</p>
+            <p class="project-description">SARIMA is what the data asks for. The observed series carry a stable yearly cycle with no drift in level, so demand is treated as stationary once the season is removed, and demand falls through the winter months. Each period also stays strongly correlated with the ones before it, which is the autoregressive structure the model is built on.</p>
             <p class="project-result"><span>Out-of-sample result</span> Gasoline-demand error improved by 17–21% over the naive forecast.</p>
             <div class="project-links"><a class="project-link" href="https://github.com/hectorcs23/sarima-fuel-demand" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
           </dialog>
