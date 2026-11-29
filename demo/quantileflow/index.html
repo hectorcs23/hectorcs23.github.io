@@ -132,33 +132,8 @@
   <p id="mapa-pie" class="nota pie"></p>
 </section>
 
-<section aria-labelledby="t-como">
-  <h2 id="t-como">5. How it is built</h2>
-  <ol class="explicacion">
-    <li><strong>How many fit.</strong> One contract costs
-      <code>ask × multiplier + commission</code>. The quantity is the integer part of
-      <code>budget ÷ (cost + commission)</code>: the closing commission is reserved too, so you are
-      not left without cash on the way out. Series are never mixed and no optimal size is sought.</li>
-    <li><strong>What gets reserved.</strong> <code>outlay = quantity × cost</code> and
-      <code>reserved capital = outlay + quantity × commission</code>. Whatever is left of the budget
-      is free cash and earns no interest.</li>
-    <li><strong>What it earns.</strong> In each scenario the contract is repriced with
-      Black–Scholes at <code>IV + change</code> and
-      <code>(days to expiry − days elapsed)</code>. You are assumed to exit one semispread below
-      the theoretical price, except at expiry, where the payoff rules. Then
-      <code>PnL = quantity × (exit × multiplier − commission) − outlay</code>.</li>
-    <li><strong>What wins the comparison.</strong> The main criterion is net PnL in the target
-      scenario on the same budget. Separately the candidates are ranked by return on reserved
-      capital and by robustness, which is the worst PnL on the list. If no candidate has a positive
-      worst case, <strong>staying in cash</strong> wins.</li>
-    <li><strong>What it does not do.</strong> It attaches no probabilities to the scenarios, so the
-      worst case on the list is not the maximum loss: a long option can lose the entire outlay. It
-      places no orders and it is not a forecast.</li>
-  </ol>
-</section>
-
 <section aria-labelledby="t-validacion">
-  <h2 id="t-validacion">6. Cross-check against the Python engine</h2>
+  <h2 id="t-validacion">5. Cross-check against the Python engine</h2>
   <p class="nota">
     The Python engine reprices with a PDE solver; this port uses the closed form of Black–Scholes.
     For European options with flat IV — the scope the engine itself declares — they are equivalent.
