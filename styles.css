@@ -298,27 +298,6 @@ h1, h2, p { margin-top: 0; }
   letter-spacing: 0.08em;
 }
 
-.tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0.45rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tag-list li {
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  color: var(--muted);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  line-height: 1.45;
-  text-transform: uppercase;
-}
-
 .project-description {
   max-width: 72ch;
   margin: 0.5rem 0 0.9rem;
