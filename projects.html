@@ -80,9 +80,9 @@
               <video class="detail-img" src="assets/projects/bell-furnace-anim.mp4" poster="assets/projects/bell-furnace-anim-poster.png" autoplay muted loop playsinline aria-label="Simulated temperature field of four steel coils through a 35 hour annealing cycle"></video>
               <figcaption>The simulated temperature field across the four coils over a 35 h cycle, from the furnace model.</figcaption>
             </figure>
-            <p class="project-description">Anisotropic heat transfer through wound coils, tracking the cold spot that decides when the cycle can end, with a simulated-annealing optimizer for the load.</p>
+            <p class="project-description">Anisotropic heat transfer through wound coils, tracking the cold spot that decides when the cycle can end.</p>
             <p class="project-description">The version handed over to the plant adds a JMAK recrystallization layer on top of the thermal field, with mechanical properties predicted from a correlation study on plant data. Predicted properties came within 10% of the measured values.</p>
-            <p class="project-description">Additionally, an algorithm for building the loads was developed under the same simulated-annealing scheme. Coils are swapped between charges and every candidate arrangement is scored by an objective function that weighs total charge mass against stack height, the two quantities that decide how much steel fits under one bell and how far the heat has to travel to reach the cold spot. Swaps that worsen the score are still accepted with a probability that falls as the temperature drops, so the search roams over very different charge layouts early on and settles into refinement late.</p>
+            <p class="project-description">Additionally, an algorithm for building the loads was developed under a simulated-annealing scheme. Coils are swapped between charges and every candidate arrangement is scored by an objective function that weighs total charge mass against stack height, the two quantities that decide how much steel fits under one bell and how far the heat has to travel to reach the cold spot. Swaps that worsen the score are still accepted with a probability that falls as the temperature drops, so the search roams over very different charge layouts early on and settles into refinement late.</p>
             <p class="project-result"><span>Validated result</span> 12.6 °C cold-spot RMSE; production trials shortened cycles by 8%.</p>
             <div class="project-links"><a class="project-link" href="https://github.com/hectorcs23/bell-annealing-optimization" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
           </dialog>
@@ -132,7 +132,7 @@
               <img class="detail-img" src="assets/projects/fringe-scanner.png" alt="Four stages of the scanner pipeline: projected fringes, height map, STL mesh and 3D print" loading="lazy" decoding="async"/>
               <figcaption></figcaption>
             </figure>
-            <p class="project-description">Phase-shifted fringes give the wrapped phase and several frequencies remove the ambiguity. Calibration and triangulation produce a printable STL.</p>
+            <p class="project-description">Four-step phase shifting recovers the wrapped phase, which is unwrapped across several frequencies and turned into physical depth through a geometric calibration and a height model. Filtering and object masking clean the measured field before reconstruction, and a hemisphere is scanned first to choose between single- and multi-frequency unwrapping.</p>
             <p class="project-result"><span>Complete pipeline</span> Projected fringes to a printable three-dimensional mesh.</p>
             <div class="project-links"><a class="project-link" href="https://github.com/hectorcs23/fringe-projection-3d-reconstruction" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
           </dialog>
