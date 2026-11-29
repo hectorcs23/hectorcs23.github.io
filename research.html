@@ -44,7 +44,7 @@
           <div class="research-body">
             <p class="project-description">Optimizing turbulent flows needs the gradient of a long-time average, but in a chaotic system the tangent solution grows exponentially and the usual gradient blows up. On a Lorenz benchmark with a known exact answer, I compared a Monte Carlo ensemble against two orbit-based methods. For the unstable periodic orbits I implemented a variational Newton solver from scratch, with a sparse LU solution of the Newton system. For the discontinuous periodic orbits I implemented a continuation in ρ that closes a single reference trajectory up to a fixed gap, which removes the orbit search entirely.</p>
             <div class="project-bottom">
-              <p class="project-result"><span>Result</span> The unstable periodic orbits recover the exact sensitivity to 10<sup>−14</sup> and match the published values of Lasagna (2018) to 7 decimals. One discontinuous orbit on a moving plane reaches 10<sup>−12</sup> from a single reference trajectory; on a fixed plane one reference gives 1.4029 and fifty give 1.0093 ± 0.0077. Monte Carlo with 1,000 trajectories keeps a statistical error of about 0.006.</p>
+              <p class="project-result"><span>Result</span> The unstable periodic orbits recover the exact sensitivity to 10<sup>−14</sup> and match the published values of Lasagna (2018) to 7 decimals. One discontinuous orbit on a moving plane reaches 10<sup>−12</sup> from a single reference trajectory. Monte Carlo with 1,000 trajectories keeps a statistical error of about 0.006.</p>
             </div>
           </div>
 
@@ -77,7 +77,7 @@
           <div class="research-body">
             <p class="project-description">We built a Python backtesting engine end to end, from data loading and signal generation to execution simulation and risk metrics, and used it to screen trend and mean-reversion rules across a universe of large caps. A later phase moved from fixed to dynamic position sizing, comparing equal weight, inverse volatility, a volatility target and a momentum tilt on the same signals, and automated the result as paper trading through Alpaca.</p>
             <div class="project-bottom">
-              <p class="project-result"><span>Results</span> The cross-asset strategy holds a Sharpe of 0.87 out of sample from October 2021 to April 2026 with 5 bps of costs, a maximum drawdown of 13.3% and a 54% hit rate over 296 trades. On sizing, a 10% volatility target matched equal weight on Sharpe, 0.44 against 0.43, while cutting the maximum drawdown from 34.1% to 16.1%.</p>
+              <p class="project-result"><span>Results</span> The technical indicators showed no edge: broken down ticker by ticker, the gains look like chance rather than a repeatable edge. A cross-asset strategy holds a Sharpe of 0.87 out of sample from October 2021 to April 2026 with 5 bps of costs, a maximum drawdown of 13.3% and a 54% hit rate over 296 trades, but most of that Sharpe is explained by beta rather than by the residuals. On sizing, a 10% volatility target matched equal weight on Sharpe, 0.44 against 0.43, while cutting the maximum drawdown from 34.1% to 16.1%.</p>
             </div>
           </div>
 
